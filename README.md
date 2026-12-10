@@ -18,3 +18,7 @@ This is a constrained rule-based analytics assistant, not a general-purpose LLM 
 ```bash
 python -m pytest -q
 ```
+
+## Optional local LLM
+
+Install Ollama locally, run `ollama pull qwen2.5:1.5b`, and start the Ollama service. Enable the local LLM checkbox in Streamlit. The model translates questions into supported commands; pandas performs the calculations. Only column names and the question are sent to the local model, not dataset rows. No generated Python or SQL is executed. The local LLM integration has not yet been live-tested.
